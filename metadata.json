@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Celestial Particles - Interactive AI Experience",
+  "description": "A high-performance real-time particle system controlled by hand gestures using computer vision. Features multiple templates like Saturn, Hearts, and Fireworks with multi-template blending and customizable colors.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
